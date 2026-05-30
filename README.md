@@ -32,7 +32,7 @@ Claude Code burns tokens on verbose output, redundant searches, unfiltered Bash 
 
 ```bash
 # One command install
-npx skills add LG-token-saver
+npx skills add jnbno1163/LG-token-saver
 ```
 
 Auto-activates. No config. 87% savings from the first message.

@@ -13,7 +13,7 @@ description: Save 87% token usage. Zero install. Input+Output+Context optimizati
 
 ```bash
 # 1. Install
-npx skills add LG-token-saver
+npx skills add jnbno1163/LG-token-saver
 
 # 2. Check current usage
 /cost
@@ -150,5 +150,5 @@ Yes. LG-token-saver is purely behavioral — no conflicts with any other skill o
 ---
 
 **Author:** LiaoGong / CC杰 · MIT License · v3.0 (2026-05-29)
-**Install:** `npx skills add LG-token-saver`
+**Install:** `npx skills add jnbno1163/LG-token-saver`
 **Verify:** `/cost` before → do task → `/cost` after
